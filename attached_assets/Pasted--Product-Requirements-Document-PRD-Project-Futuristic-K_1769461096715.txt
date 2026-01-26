@@ -1,0 +1,271 @@
+## Product Requirements Document (PRD)
+
+**Project:** Futuristic Kids Math Learning Platform
+**Audience:** Children (Grades 1–7), Parents, Teachers
+**Theme:** Futuristic / Sci‑Fi (Teal & Silver Color Palette)
+
+---
+
+# 1. Product Vision & Goals
+
+## Vision
+
+Create a fun, futuristic math learning website/application that helps children master grade-level math skills through interactive games, checkpoints, and progress tracking.
+
+## Primary Goals
+
+* Help students improve math fluency and conceptual understanding.
+* Provide engaging, game-based learning for Grades 1–7.
+* Allow guests to explore content while encouraging sign-ups for progress tracking.
+* Use futuristic visuals to increase excitement and engagement.
+
+## Success Metrics
+
+* Students increase math accuracy to 90%+ in targeted skills.
+* Students complete weekly checkpoints.
+* Average session time ≥ 10 minutes.
+* Parent/teacher reports show skill progression.
+
+---
+
+# 2. Target Users
+
+## Primary Users
+
+* Children ages 6–13 (Grades 1–7)
+
+## Secondary Users
+
+* Parents monitoring progress
+* Teachers assigning practice
+
+---
+
+# 3. Key Features & Requirements
+
+## 3.1 Authentication & Access
+
+### Login / Signup
+
+* Email + password signup
+* Optional Google / Apple login
+* Child-friendly username + avatar setup
+
+### Guest Mode
+
+* Guests can:
+
+  * Play **up to 4 selected games** (curated demo games)
+  * Access **all grade levels (Grades 1–7)**, but with limited content depth per topic
+  * Try sample questions and mini-challenges
+
+* Guests cannot:
+
+  * Save progress or checkpoints
+  * Earn permanent badges or rewards
+  * Access full curriculum paths or teacher dashboards
+
+* Upgrade Prompting:
+
+  * After completing a demo game or reaching a checkpoint, guests are prompted to sign up to unlock full access.
+
+---
+
+## 3.2 Grade-Level Structure
+
+Each grade has structured skill tracks.
+
+### Supported Grades
+
+* Grade 1
+* Grade 2
+* Grade 3
+* Grade 4
+* Grade 5
+* Grade 6
+* Grade 7
+
+### Example Skill Tracks
+
+| Grade | Core Topics                              |
+| ----- | ---------------------------------------- |
+| 1st   | Counting, Addition, Subtraction, Shapes  |
+| 2nd   | Place Value, Word Problems, Time & Money |
+| 3rd   | Multiplication, Division, Fractions      |
+| 4th   | Multi-digit Math, Decimals, Geometry     |
+| 5th   | Fractions & Decimals, Volume, Graphing   |
+| 6th   | Ratios, Integers, Algebra Basics         |
+| 7th   | Expressions, Equations, Probability      |
+
+---
+
+# 4. Games & Interactive Learning
+
+## Required Number of Games: 7–8
+
+### Game 1: Math Galaxy Quest
+
+* Space adventure where kids solve problems to travel to planets.
+* Topics: Grade-based adaptive questions.
+
+### Game 2: Robot Builder Math
+
+* Solve equations to build robot parts.
+* Rewards unlock robot customization.
+
+### Game 3: Time Warp Challenge
+
+* Speed-based math drills with futuristic countdown visuals.
+
+### Game 4: Fraction Lab Simulator
+
+* Virtual lab experiments with fractions and decimals.
+
+### Game 5: Alien Market Math
+
+* Kids buy/sell items using math (money, decimals, word problems).
+
+### Game 6: Geometry Space Station
+
+* Shape matching, angle building, 3D model exploration.
+
+### Game 7: Math Battle Arena
+
+* Player vs AI math challenges with levels and leaderboards.
+
+### Game 8 (Optional Bonus): Coding + Math Puzzle World
+
+* Logic puzzles integrating math reasoning and patterns.
+
+---
+
+# 5. Checkpoints & Progress System
+
+## Learning Checkpoints
+
+* End-of-topic quizzes
+* Boss-level challenge after each unit
+
+## Rewards System
+
+* Badges (e.g., “Addition Ace,” “Fraction Master”)
+* Futuristic avatars & spaceship skins
+* Level progression (Level 1–50)
+
+## Progress Dashboard
+
+* Skill mastery percentage
+* Time spent learning
+* Weekly goals
+
+---
+
+# 6. UI / UX Design Requirements
+
+## Visual Theme
+
+* Futuristic sci-fi style
+* Primary colors: Teal, Silver, Dark Navy
+* Neon highlights, glowing buttons, holographic panels
+
+## UX Principles
+
+* Large buttons for kids
+* Minimal text, strong visuals
+* Friendly AI mascot guide
+
+---
+
+# 7. Technical Requirements
+
+## Frontend
+
+* Responsive web app (mobile, tablet, desktop)
+* Framework: React / Next.js (or Replit-friendly stack)
+* Game engine: HTML5 Canvas / Phaser.js
+
+## Backend
+
+* User accounts & authentication
+* Progress storage (database)
+* Grade & question content API
+* Analytics & progress reports
+
+## Database
+
+* Users
+* Game progress
+* Question bank by grade/topic
+* Rewards & achievements
+
+---
+
+# 8. Admin & Teacher Tools
+
+* Content management for questions
+* Grade curriculum editor
+* Class group creation
+* Teacher dashboards
+
+---
+
+# 9. Milestones & Build Phases
+
+## Phase 1: MVP (Weeks 1–4)
+
+* Landing page
+* Login / Signup / Guest mode
+* Grade selection
+* 2 basic games
+
+## Phase 2: Core Learning Platform (Weeks 5–8)
+
+* All grade topics
+* 5+ games
+* Progress tracking
+* Checkpoints
+
+## Phase 3: Gamification & Polish (Weeks 9–12)
+
+* Badges & avatars
+* Leaderboards
+* Futuristic UI animations
+
+## Phase 4: Teacher & Parent Tools (Weeks 13–16)
+
+* Dashboards
+* Reports
+* Class features
+
+---
+
+# 10. Risks & Constraints
+
+* Keeping games educational, not just entertaining
+* Age-appropriate UI complexity
+* Question content accuracy
+* Performance on low-end devices
+
+---
+
+# 11. Future Enhancements
+
+* AI tutor chatbot
+* Adaptive difficulty engine
+* Multiplayer classrooms
+* Voice-based math challenges
+* Mobile apps (iOS/Android)
+
+---
+
+# 12. Acceptance Criteria
+
+* Students can log in or use guest mode.
+* Grades 1–7 content available.
+* Minimum 7 math learning games functional.
+* Checkpoints and progress tracking implemented.
+* Futuristic teal & silver theme applied across UI.
+
+---
+
+**End of PRD**
